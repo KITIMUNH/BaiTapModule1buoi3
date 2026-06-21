@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote Block Pseudo-elements</title>
+    <style>
+       
+        body {
+            background-color: #f4f5f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif; 
+        }
+
+        
+        .quote-container {
+            background-color: #ffffff;
+            max-width: 650px;
+            padding: 40px 50px 30px 60px;
+            border-left: 6px solid #2874a6; 
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            font-family: 'Georgia', serif; 
+            font-size: 18px;
+            line-height: 1.8;
+            color: #4a4a4a;
+            font-style: italic;
+            position: relative;
+        }
+
+       
+        .quote-container::first-letter {
+            font-size: 55px;
+            color: #2874a6; 
+            font-weight: bold;
+            font-style: normal;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+            margin-top: -6px;
+        }
+
+      
+        .quote-container::before {
+            content: "“";
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 80px;
+            color: #d1d5db; /* Màu xám nhạt */
+            font-family: Arial, sans-serif;
+            font-style: normal;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        
+        .quote-container::after {
+           
+            content: "”\A - Tỷ phú công nghệ -";
+            white-space: pre; 
+            display: block;
+            text-align: right;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            color: #888888;
+            font-weight: bold;
+            font-style: normal; 
+            margin-top: 10px;
+            line-height: 2;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="quote-container">
+        Đột phá không đến từ việc cố gắng tạo ra thứ gì đó lớn lao, mà từ việc liên tục giải quyết các vấn đề nhỏ nhặt xung quanh cuộc sống của bạn. Khi bạn tập trung xây dựng sản phẩm mang lại giá trị thực sự cho người dùng, những điều vĩ đại sẽ tự nhiên theo sau.
+    </div>
+
+</body>
+</html>

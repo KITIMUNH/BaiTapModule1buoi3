@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Nguyễn Văn A</title>
+
+    <style>
+
+:root {
+  
+    --main-font: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    --primary-color: #20c997; 
+    --text-light: #e0e0e0;
+}
+
+html {
+    font-size: 16px; 
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--main-font);
+    box-sizing: border-box;
+}
+
+
+.portfolio-section {
+    
+    background: linear-gradient(
+        rgba(44, 53, 63, 0.85), 
+        rgba(44, 53, 63, 0.85)
+    ), url('LINK_ANH_CUA_BAN_O_DAY_NHA') center/cover no-repeat fixed;
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.portfolio-content {
+    max-width: 600px;
+    padding: 20px;
+}
+
+.author-name {
+    font-size: 3.5rem; 
+    color: #ffffff;
+    margin: 0 0 20px 0;
+    position: relative;
+    display: inline-block;
+}
+
+.job-title {
+    font-size: 1.5rem; 
+    color: var(--text-light);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+
+.description {
+    font-size: 15px;
+    color: #a0aab2;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+
+.highlight-text {
+    font-size: 13px;
+    color: var(--primary-color);
+    letter-spacing: 6px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+
+.author-name::after {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 400px; 
+    height: 3px;  
+    background-color: var(--primary-color);
+}
+
+
+.btn-download {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid var(--primary-color);
+    padding: 12px 35px;
+    font-size: 14px; 
+    font-family: inherit;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+}
+
+
+.btn-download:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    box-shadow: 0 4px 15px rgba(32, 201, 151, 0.3); 
+}
+    </style>
+</head>
+<body>
+
+    <section class="portfolio-section">
+        <div class="portfolio-content">
+            <h1 class="author-name">Lâm Minh Hiệp</h1>
+            <h2 class="job-title">Frontend Developer</h2>
+            
+            <p class="description">
+                Thiết kế trải nghiệm người dùng, sáng tạo giao diện độc đáo, tối ưu hoá tương tác.
+            </p>
+            
+            <p class="highlight-text">SÁNG TẠO ĐỂ DẪN ĐẦU</p>
+            
+            <button class="btn-download">Tải CV</button>
+        </div>
+    </section>
+
+</body>
+</html>
